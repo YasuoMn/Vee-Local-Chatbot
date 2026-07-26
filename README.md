@@ -1,5 +1,7 @@
 # Vee Chatbot
 
+> Warning: This project is intended for macOS. The provided build steps create a macOS app bundle and use Finder-style opening commands, so it is not designed to build or run as-is on Windows or Linux.
+
 This project creates a simple desktop app that lets you talk with an AI on your local system.
 
 The app uses `tkinter` for the user interface and sends conversation data to a local LLM API at `http://localhost:11434/api/chat`.
@@ -55,16 +57,22 @@ Other examples include models like `llama2`, `mistral`, or any model available i
 
 ### Run the model locally
 
-Start the local Ollama API server on port 11434:
+Start the local Ollama server:
 
 ```bash
-ollama serve qwen3:14b --listen 11434
+ollama serve
 ```
 
 Then run the app in another terminal:
 
 ```bash
 python3 chatbot.py
+```
+
+To test the model manually in a separate terminal, you can run:
+
+```bash
+ollama run qwen3:14b
 ```
 ## Build a standalone app
 
@@ -102,3 +110,7 @@ The generated app bundle will appear in `dist/chatbot.app` and the build artifac
 ## Customization
 
 To change the character you chat with, edit the `SYSTEM_PROMPT` section in `chatbot.py` and restart the app.
+
+## Disclaimer
+
+I do not own the images used in this project. If you are the author of any of these images and would like to have them removed, feel free to contact me 

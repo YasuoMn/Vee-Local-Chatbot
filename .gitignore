@@ -2,6 +2,7 @@
 build/
 dist/
 venv/
+.venv/
 __pycache__/
 *.py[cod]
 *.pyo
@@ -9,3 +10,6 @@ __pycache__/
 *.log
 *.sqlite3
 *.egg-info/
+*.spec
+.pytest_cache/
+.mypy_cache/
